@@ -1,0 +1,1 @@
+export default function App(){ return (<div style={{padding:20}}><h1>Inkhale</h1><p>App source missing in environment.</p></div>) }
